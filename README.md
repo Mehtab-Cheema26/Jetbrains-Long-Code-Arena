@@ -24,4 +24,3 @@ Repository-level LLM benchmarking extends isolated code evaluation to full proje
 ## Tech Stack
 
 `Python` · `OpenAI API` · `Together AI` · `Hugging Face` · `BM25` · `AST` · `CodeBLEU` · `BERTScore`
-```[cite: 1]
