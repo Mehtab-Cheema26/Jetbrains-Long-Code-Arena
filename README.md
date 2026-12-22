@@ -1,9 +1,9 @@
-# JetBrains Long Code Arena — Repository-Scale LLM Evaluation
+# JetBrains Long Code Arena: Repository-Scale LLM Evaluation
 
 **Co-author · CODEX Vol. 2, No. 1 (2026)**  
 University of Toronto Mississauga · CSC393 (Fall 2025)
 
-📄 **Paper:** [JetBrains Long Code Arena — CODEX Vol. 2, No. 1 (2026)](https://jps.library.utoronto.ca/index.php/mcsjournal/article/view/47583)
+📄 **Paper:** [JetBrains Long Code Arena (CODEX Vol. 2, No. 1, 2026)](https://jps.library.utoronto.ca/index.php/mcsjournal/article/view/47583)
 
 🔗 **Full Team Repository:** [CSC392-CSC492-Building-AI-ML-systems/Autumn2025-JetBrains-LongCodeArena](https://github.com/CSC392-CSC492-Building-AI-ML-systems/Autumn2025-JetBrains-LongCodeArena)
 
@@ -28,8 +28,8 @@ The generator was **GPT-5 Nano**. Seven prompt variants were compared; the struc
 
 | Prompt | CompScore | Change from baseline |
 | --- | ---: | ---: |
-| `v1_original` — original direct instructions | 70.28% | Baseline |
-| `v2_structured` — explicit task, requirements, and output formatting | **77.91%** | **+7.63 percentage points** |
+| `v1_original` (original direct instructions) | 70.28% | Baseline |
+| `v2_structured` (explicit task, requirements, and output formatting) | **77.91%** | **+7.63 percentage points** |
 
 This is approximately **10.9% relative improvement** over the baseline score. Sources: [saved aggregate results](https://github.com/CSC392-CSC492-Building-AI-ML-systems/Autumn2025-JetBrains-LongCodeArena/blob/940369c178c1052db2fee131cc409e2f189bc66e/module_summarization/result_gold.json), [prompt templates](https://github.com/CSC392-CSC492-Building-AI-ML-systems/Autumn2025-JetBrains-LongCodeArena/blob/940369c178c1052db2fee131cc409e2f189bc66e/module_summarization/prompt_templates.py), and [paper, section 4.3.4](https://jps.library.utoronto.ca/index.php/mcsjournal/article/view/47583).
 
